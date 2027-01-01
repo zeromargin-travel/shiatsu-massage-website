@@ -185,11 +185,253 @@ body.parallax-bg #black-friday,
 body.parallax-bg #kerst-actie {
   background: linear-gradient(135deg, #0c1f17 0%, #142c21 50%, #0e1e17 100%) !important;
 }
+body.parallax-bg #nieuwjaar-actie,
+#nieuwjaar-actie {
+  scroll-margin-top: 80px;
+  background-color: #faf6ef !important;
+  background-image: radial-gradient(circle at 12% 20%, rgba(158, 53, 43, 0.045) 0%, transparent 45%),
+                    radial-gradient(circle at 90% 80%, rgba(209, 184, 138, 0.12) 0%, transparent 48%) !important;
+  padding: 4.5rem 1.5rem 4.2rem !important;
+  border-top: 1px solid #d1b88a;
+  border-bottom: 3px solid #9e352b;
+  color: #232528;
+}
 body.parallax-bg #autumn-offer {
   background: rgba(255, 243, 220, 0.88) !important;
 }
 body.parallax-bg #campaigns {
   background: rgba(255, 245, 235, 0.88) !important;
+}
+
+/* Nieuwjaarsactie 2027 (Plan C: Hatsuhinode Minimal) */
+.ny-frame {
+  max-width: 1020px;
+  margin: 0 auto;
+  background: #fffdf9;
+  border: 1px solid #d9c7a7;
+  padding: 3rem;
+  box-shadow: 0 12px 32px rgba(35, 37, 40, 0.05);
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  position: relative;
+}
+.ny-frame::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(209, 184, 138, 0.45);
+  pointer-events: none;
+}
+.ny-left {
+  position: relative;
+  z-index: 1;
+}
+.ny-eyebrow-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+.ny-stamp {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid #9e352b;
+  color: #9e352b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+}
+.ny-eyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9e352b;
+  line-height: 1.4;
+}
+.ny-title {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 2.1rem;
+  font-weight: 600;
+  color: #232528 !important;
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+.ny-rule {
+  width: 48px;
+  height: 1.5px;
+  background: #9e352b;
+  margin-bottom: 1.2rem;
+}
+.ny-body {
+  font-size: 0.98rem;
+  color: #46484b;
+  line-height: 1.78;
+  margin-bottom: 1.5rem;
+}
+.ny-points {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #36393c;
+}
+.ny-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.ny-points svg {
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+.ny-right {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.ny-price-list {
+  border-top: 1.5px solid #232528;
+  border-bottom: 1.5px solid #232528;
+}
+.ny-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 1.15rem 0.9rem;
+  border-bottom: 1px solid #e4d8c3;
+}
+.ny-row:last-child {
+  border-bottom: none;
+}
+.ny-row--featured {
+  background: rgba(158, 53, 43, 0.055);
+  border-left: 3px solid #9e352b;
+  padding-left: calc(0.9rem - 3px);
+}
+.ny-row-left {
+  text-align: left;
+}
+.ny-row-title-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.ny-row-duration {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.28rem;
+  font-weight: 600;
+  color: #232528;
+}
+.ny-row-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background: #9e352b;
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+.ny-row-sub {
+  font-size: 0.82rem;
+  color: #66696c;
+  margin-top: 2px;
+}
+.ny-row-right {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.ny-old {
+  font-size: 0.95rem;
+  color: #8f8a80;
+  text-decoration: line-through;
+}
+.ny-new {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.95rem;
+  font-weight: 600;
+  color: #9e352b;
+  line-height: 1;
+}
+.ny-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  padding: 14px 20px;
+  background: #232528;
+  color: #faf6ef !important;
+  text-decoration: none;
+  font-size: 0.94rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  margin-top: 0.4rem;
+  box-shadow: 0 6px 18px rgba(35, 37, 40, 0.16);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+.ny-cta:hover {
+  background: #141618;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(35, 37, 40, 0.24);
+}
+.ny-meta {
+  text-align: center;
+  font-size: 0.82rem;
+  color: #6a6760;
+  margin: 0;
+}
+@media (max-width: 768px) {
+  body.parallax-bg #nieuwjaar-actie,
+  #nieuwjaar-actie {
+    padding: 3rem 1rem 2.8rem !important;
+  }
+  .ny-frame {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+    padding: 1.8rem 1.25rem;
+  }
+  .ny-frame::before {
+    inset: 6px;
+  }
+  .ny-eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+  }
+  .ny-title {
+    font-size: 1.65rem;
+  }
+  .ny-row {
+    padding: 1rem 0.65rem;
+  }
+  .ny-row--featured {
+    padding-left: calc(0.65rem - 3px);
+  }
+  .ny-row-duration {
+    font-size: 1.15rem;
+  }
+  .ny-new {
+    font-size: 1.68rem;
+  }
 }
 
 /* Black Friday 2026 特設セクション */
